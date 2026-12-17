@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zenwave — Launch, Grow &amp; Scale Across Digital &amp; Real-World Operations</title>
+  <title>zenwave-markets — Launch, Grow &amp; Scale Across Digital &amp; Real-World Operations</title>
   <style>
     :root {
       /* Restorative nature-inspired palette */
@@ -454,9 +454,48 @@
       font-size: 0.97rem;
     }
 
+    /* Products Section */
+    .products-section {
+      background-color: var(--bg-stone);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-soft);
+      transition: transform var(--transition-calm), border-color var(--transition-calm);
+    }
+
+    .product-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+
+    .product-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.16rem;
+      font-weight: 600;
+      color: var(--ink-deep);
+    }
+
+    .product-card p {
+      margin: 0;
+      color: var(--ink-slate);
+      font-size: 0.96rem;
+    }
+
     /* Testimonials Section */
     .testimonials-section {
-      background-color: var(--bg-stone);
+      background-color: var(--bg-mist);
     }
 
     .testimonials-grid {
@@ -505,7 +544,7 @@
 
     /* CTA & Inquiry Section */
     .cta-section {
-      background-color: var(--bg-mist);
+      background-color: var(--bg-stone);
       border-top: 1px solid var(--border-subtle);
     }
 
@@ -614,6 +653,7 @@
       .hero-grid,
       .pillars-grid,
       .steps-grid,
+      .products-grid,
       .testimonials-grid,
       .cta-panel {
         grid-template-columns: 1fr;
@@ -659,27 +699,28 @@
 
   <header class="site-header">
     <div class="container nav-bar">
-      <a class="brand" href="#top" aria-label="Zenwave Home">
+      <a class="brand" href="#top" aria-label="zenwave-markets Home">
         <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
           <circle cx="18" cy="18" r="16" fill="#dce5df" stroke="#3f6e67" stroke-width="1.5" />
           <path d="M7 20.5C10.5 16 14 16 18 20.5C22 25 25.5 25 29 20.5" stroke="#2c3e45" stroke-width="2.2" stroke-linecap="round" />
           <path d="M9 14.5C12 11.5 15 11.5 18 14.5C21 17.5 24 17.5 27 14.5" stroke="#4e737e" stroke-width="1.8" stroke-linecap="round" />
         </svg>
-        <span>Zenwave</span>
+        <span>zenwave-markets</span>
       </a>
 
       <nav aria-label="Primary navigation">
         <ul class="nav-links" id="primary-nav-links">
           <li><a href="#pillars">Pillars</a></li>
           <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#products">Products</a></li>
           <li><a href="#stories">Stories</a></li>
           <li><a href="#get-started">Connect</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <a class="btn btn-secondary" href="#how-it-works">Explore</a>
-        <a class="btn btn-primary" href="#get-started">Start Calmly</a>
+        <a class="btn btn-secondary" href="#products">Products</a>
+        <a class="btn btn-primary" href="#get-started">Get Started</a>
         <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav-links">
           Menu
         </button>
@@ -695,16 +736,16 @@
           <span class="eyebrow">Launch &bull; Grow &bull; Scale</span>
           <h1 id="hero-heading">From first registration to automated scale—built under one roof.</h1>
           <p class="hero-lead">
-            Zenwave helps founders and teams connect digital products, brand and packaging design, compliance, customer retention, supply chain, and AI automation into one calm operating flow—without juggling disconnected vendors.
+            zenwave-markets helps founders and teams connect digital products, brand and packaging design, compliance, customer retention, supply chain, and AI automation into one connected operating flow—without juggling disconnected vendors.
           </p>
           <div class="hero-cta-group">
-            <a class="btn btn-primary" href="#get-started">Request a Calm Walkthrough</a>
-            <a class="btn btn-secondary" href="#pillars">See Lifecycle Pillars</a>
+            <a class="btn btn-primary" href="#get-started">Request a Walkthrough</a>
+            <a class="btn btn-secondary" href="#products">Explore Products</a>
           </div>
         </div>
 
         <div class="hero-visual" aria-label="Abstract botanical and tidal wave illustration">
-          <svg viewBox="0 0 440 300" fill="none" role="img" aria-label="Layered gentle hills and calm water ripples in sage, slate blue, and stone">
+          <svg viewBox="0 0 440 300" fill="none" role="img" aria-label="Layered gentle hills and water ripples in sage, slate blue, and stone">
             <rect width="440" height="300" rx="16" fill="#eef2ef" />
             <circle cx="330" cy="84" r="46" fill="#dce5df" />
             <path d="M0 176C88 144 164 198 256 168C326 145 384 156 440 174V300H0V176Z" fill="#7b9687" fill-opacity="0.34" />
@@ -747,195 +788,4 @@
             <div class="pillar-icon" aria-hidden="true">02</div>
             <h3>Grow: CX, Retention &amp; Fulfillment</h3>
             <p>
-              Omnichannel support, loyalty and referral programs, reputation management, vendor sourcing and negotiation, warehouse/POS/ERP setup, and Amazon, Flipkart, Blinkit, or Swiggy/Zomato onboarding.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">03</div>
-            <h3>Scale: AI, Automation &amp; Team Ops</h3>
-            <p>
-              WhatsApp bots, automated lead follow-ups, invoicing, CRM-to-accounting sync, 24/7 AI support and knowledge agents, live BI dashboards, recruitment, sales/ops bootcamps, and payroll/HR systems.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- How It Works / Experience Section -->
-    <section class="steps-section" id="how-it-works" aria-labelledby="steps-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">The Experience</span>
-          <h2 id="steps-heading">How Zenwave guides a calm launch</h2>
-          <p class="section-intro">
-            Three deliberate steps designed to align your brand, web/IT stack, operations, and automation so every next stage connects naturally.
-          </p>
-        </div>
-
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">1</span>
-            <h3>Listen &amp; Map Intent</h3>
-            <p>
-              We identify your immediate bottleneck—whether legal setup, brand and packaging, web/UI, marketplace/fulfillment, CX, HR, or AI automation—and map a clear stage-by-stage plan.
-            </p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">2</span>
-            <h3>Shape a Calm Atmosphere</h3>
-            <p>
-              We craft cohesive identity, interfaces, workflows, and BI dashboards that stay organized and readable across mobile, desktop, and daily store or team operations.
-            </p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">3</span>
-            <h3>Refine with Real Humans</h3>
-            <p>
-              We train your team on CRM, sales, and ops workflows, tune bots and retention loops with real feedback, and keep every step transparent and low-friction.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Social Proof / Testimonials Section -->
-    <section class="testimonials-section" id="stories" aria-labelledby="stories-heading">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Perspectives</span>
-          <h2 id="stories-heading">What calm digital and operational presence feels like</h2>
-          <p class="section-intro">
-            Illustrative feedback showing how teams describe moving away from fragmented vendors and high-pressure pages.
-          </p>
-        </div>
-
-        <div class="testimonials-grid">
-          <figure class="quote-card">
-            <blockquote>
-              &ldquo;Replacing aggressive banners and clashing colors with a quiet, structured layout—and linking our leads straight into automated follow-ups and reporting—made our story easier to understand in seconds.&rdquo;
-            </blockquote>
-            <figcaption>
-              <span class="quote-author">Nadia Benali</span> &mdash; Product Lead
-              <span class="sample-tag">Sample quote</span>
-            </figcaption>
-          </figure>
-
-          <figure class="quote-card">
-            <blockquote>
-              &ldquo;Our visitors stay longer and reach out with clearer questions because the page feels composed rather than hurried—and our brand, packaging, and customer support all speak the same language.&rdquo;
-            </blockquote>
-            <figcaption>
-              <span class="quote-author">Tomasz Kowalski</span> &mdash; Studio Founder
-              <span class="sample-tag">Sample quote</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- Final Call-to-Action & Newsletter/Inquiry Section -->
-    <section class="cta-section" id="get-started" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-panel">
-          <div class="cta-copy">
-            <span class="section-label">Begin Gently</span>
-            <h2 id="cta-heading">Ready for a calmer marketing and growth presence?</h2>
-            <p>
-              Share a note on whether you are at Launch (legal, brand, packaging, web), Grow (CX, retention, sourcing, marketplaces), or Scale (AI agents, WhatsApp/CRM automation, BI dashboards, HR/training), or subscribe for occasional notes on calm digital craft.
-            </p>
-            <p>
-              No high-pressure funnels or noisy sequences&mdash;just thoughtful conversation at a steady pace. Legal and compliance filings are coordinated via partner lawyers/CS.
-            </p>
-          </div>
-
-          <form class="inquiry-form" id="zenwave-form" novalidate>
-            <div class="field-group">
-              <label for="visitor-name">Your name</label>
-              <input id="visitor-name" name="name" type="text" autocomplete="name" placeholder="Maya Lin" required />
-            </div>
-
-            <div class="field-group">
-              <label for="visitor-email">Email address</label>
-              <input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="maya@example.com" required />
-            </div>
-
-            <div class="field-group">
-              <label for="visitor-note">What are you working on? (Optional)</label>
-              <textarea id="visitor-note" name="note" placeholder="Tell us about your stage (Launch, Grow, Scale), goals, or timeline..."></textarea>
-            </div>
-
-            <button class="btn btn-primary" type="submit">Send Calm Inquiry</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Zenwave</strong> &mdash; Designed for clarity and calm across Launch, Grow &amp; Scale.
-      </div>
-      <ul class="footer-links">
-        <li><a href="#pillars">Pillars</a></li>
-        <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="#stories">Stories</a></li>
-        <li><a href="#get-started">Connect</a></li>
-      </ul>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      const menuToggle = document.getElementById("menu-toggle");
-      const navLinks = document.getElementById("primary-nav-links");
-      const form = document.getElementById("zenwave-form");
-      const statusEl = document.getElementById("form-status");
-
-      if (menuToggle && navLinks) {
-        menuToggle.addEventListener("click", function () {
-          const isOpen = navLinks.classList.toggle("open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
-        });
-
-        navLinks.querySelectorAll("a").forEach(function (link) {
-          link.addEventListener("click", function () {
-            navLinks.classList.remove("open");
-            menuToggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
-
-      if (form && statusEl) {
-        form.addEventListener("submit", function (event) {
-          event.preventDefault();
-          const nameInput = document.getElementById("visitor-name");
-          const emailInput = document.getElementById("visitor-email");
-
-          const nameVal = nameInput ? nameInput.value.trim() : "";
-          const emailVal = emailInput ? emailInput.value.trim() : "";
-
-          if (!nameVal) {
-            statusEl.textContent = "Please share your name so we know how to address you.";
-            if (nameInput) nameInput.focus();
-            return;
-          }
-
-          if (!emailVal || emailVal.indexOf("@") === -1) {
-            statusEl.textContent = "Please enter a valid email address so we can follow up gently.";
-            if (emailInput) emailInput.focus();
-            return;
-          }
-
-          statusEl.textContent = "Thank you, " + nameVal + ". Your calm inquiry has been noted locally for this preview.";
-          form.reset();
-        });
-      }
-    })();
-  </script>
-</body>
-</html>
+              Omnichannel support, loyalty and referral
